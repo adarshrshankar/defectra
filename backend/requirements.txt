@@ -1,0 +1,35 @@
+# MSDP Hybrid Defect Predictor - Requirements
+# ============================================
+
+# Flask API
+flask>=3.0.0
+flask-cors>=4.0.0
+
+# Gradio UI Framework
+gradio>=4.16.0
+
+# Deep Learning - PyTorch (using latest available versions)
+torch>=2.6.0
+torchvision>=0.21.0
+torchaudio>=2.6.0
+
+# Transformers (CodeBERT)
+transformers>=4.36.0
+
+# Graph Neural Networks
+torch-geometric>=2.4.0
+
+# Tree-sitter for AST parsing
+tree-sitter-language-pack>=0.1.1
+
+# NOTE: torch-geometric extension packages (torch-scatter, torch-sparse, etc.)
+# will be installed automatically or may need manual installation.
+# See requirements-minimal.txt for step-by-step installation.
+
+# Standard dependencies (usually included but listed for completeness)
+# These are typically already available in Python environments:
+# - re (built-in)
+# - os (built-in)
+# - unicodedata (built-in)
+# - warnings (built-in)
+# - json (built-in)

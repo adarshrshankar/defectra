@@ -1,0 +1,50 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Build outputs and caches
+dist/
+frontend/dist/
+.vite/
+frontend/.vite/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Python virtual environments
+venv/
+.venv/
+backend/venv/
+backend/.venv/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+google-services.json
+GoogleService-Info.plist
+
+# Logs and local generated reports
+logs/
+frontend/logs/
+*.log
+out.json
+out.txt
+
+# ML model weights and generated uploads
+*.pt
+*.pth
+backend/*.pt
+backend/*.pth
+backend/models/*.pt
+backend/models/*.pth
+backend/uploads/*
+!backend/uploads/.gitkeep
